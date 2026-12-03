@@ -1,4 +1,4 @@
-# Individual Writeup — Ethan
+# Individual Writeup: Ethan
 
 ## What changed from the spec, and why?
 The biggest change was splitting the app into two menus, one for officers and one for passengers, which also meant Main needed two command handlers instead of one. 
