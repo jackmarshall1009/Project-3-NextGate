@@ -123,4 +123,4 @@ Airport security queue system that allows customers to check in ahead of time an
 
 
 # Gen AI Usage
-   - Gen AI was used to help brainstorm and draft some classes and methods. All suggestions were manually reviewed and manually inputed with user changes made when seen fit. We found AI to be particularly useful when writing the controller class, as it was able to decipher minor changes that needed to be made to other team members classes, and suggesting the best way to combine everything.
+   - Gen AI was used to help brainstorm and draft some classes and methods. All suggestions were manually reviewed and manually inputed with user changes made when seen fit. We found AI to be particularly useful when writing the controller class, as it was able to decipher minor changes that needed to be made to other team members classes, and suggesting the best way to combine everything. Post D4, we additionally used GenAI to help build part of our presentation, but nothing for the actual project file.
