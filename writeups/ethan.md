@@ -27,8 +27,8 @@ If I started over, I'd design the Queue as a deque from the start, give Security
 
 
 ## Where did MVC feel like overhead, and how did I handle it?
-Main had to shuttle a lot of data back and forth. showAllLines calls currentPassenger and getLine once per lane just to hand it to the view. 
-We kept that in one helper so it didn't clutter the command handlers. The other overhead was coordination. 
+Main had to move a lot of data back and forth. showAllLines calls currentPassenger and getLine once per lane just to hand it to the view. 
+We kept that in one helper so it didn't confuse the command handlers. The other overhead was coordination. 
 Since I wrote the view and teammates wrote the controller, our method names didn't match at first. We fixed it by sharing the current files and matching the view to what Main expected.
 
 
